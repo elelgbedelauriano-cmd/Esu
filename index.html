@@ -1,0 +1,1063 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ÉSÚ — Ça pousse. Le pousse-cheveux.</title>
+<meta name="description" content="ÉSÚ : champoing, après-shampoing, huile et baume pousse-cheveux. Découvrez la gamme et commandez.">
+<meta name="theme-color" content="#100E0B">
+<!-- À RENSEIGNER : <link rel="canonical" href="https://…"> et <meta property="og:image" content="…"> une fois le site publié -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="preload" as="image" href="img/gamme-complete.webp" type="image/webp">
+
+<style>
+:root{
+  --noir:#100E0B; --noir2:#1B1712; --or:#C69A45; --champagne:#DCC69A;
+  --ivoire:#F8F3E9; --beige:#E9DCC8; --sauge:#7E8760; --gris:#DAD8D3;
+  --terra:#A8421F; --terra2:#E0764A; --peche:#F2D3B3; --emeraude:#12201A; --indigo:#141A33; --bleu:#C9D6E3;
+  --serif:"Instrument Serif","Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --gut:clamp(1.25rem,4.5vw,4.5rem);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scrollbar-gutter:stable}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+body{margin:0;background:var(--noir);color:var(--ivoire);font-family:var(--sans);font-size:clamp(1rem,.95rem + .25vw,1.125rem);line-height:1.55;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3,p,figure,ul{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--champagne);outline-offset:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:1rem;top:-5rem;z-index:300;padding:.7rem 1rem;background:var(--ivoire);color:var(--noir);transition:top .3s}
+.skip:focus{top:1rem}
+body::after{content:"";position:fixed;inset:-50%;z-index:250;pointer-events:none;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+/* typo */
+.eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--or)}
+.h-xxl{font-family:var(--serif);font-weight:400;line-height:.9;letter-spacing:-.02em;font-size:clamp(3.6rem,13.5vw,14rem)}
+.h-xl{font-family:var(--serif);font-weight:400;line-height:.95;letter-spacing:-.015em;font-size:clamp(2.8rem,8vw,8.5rem)}
+.h-lg{font-family:var(--serif);font-weight:400;line-height:1;font-size:clamp(2rem,4.2vw,4.4rem)}
+em{font-style:italic}
+.c-mask{display:inline-block;overflow:hidden;vertical-align:top;padding:.08em .02em .14em;margin:-.08em -.02em -.14em}
+.w{display:inline-block;white-space:nowrap}
+.c{display:inline-block}
+.wd{display:inline-block}
+.tag{display:inline-block;padding:.25rem .6rem;border:1px solid currentColor;border-radius:99px;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.tiny{font-size:.78rem;opacity:.7}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto 0;z-index:120;display:flex;align-items:center;justify-content:space-between;padding:1rem var(--gut)}
+.hd::before{content:"";position:absolute;inset:0 0 -2rem;z-index:-1;pointer-events:none;background:linear-gradient(rgb(16 14 11/.85),transparent)}
+.logo{font-family:var(--serif);font-size:1.9rem;letter-spacing:.06em;text-decoration:none;line-height:1}
+.nav{display:none;gap:2rem}
+.nav a{font-size:.8rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;opacity:.8;transition:opacity .3s,color .3s}
+.nav a:hover,.nav a[aria-current="true"]{opacity:1;color:var(--champagne)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.9rem 1.5rem;border:1px solid var(--or);border-radius:99px;background:transparent;color:var(--ivoire);font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .35s var(--ease),color .35s var(--ease)}
+.btn:hover,.btn:focus-visible{background:var(--or);color:var(--noir)}
+.btn--solid{background:var(--or);color:var(--noir)}
+.btn--solid:hover,.btn--solid:focus-visible{background:var(--champagne)}
+.btn[aria-disabled="true"]{opacity:.5;cursor:not-allowed}
+.btn[aria-disabled="true"]:hover{background:transparent;color:inherit}
+.btn--dark{color:var(--noir);border-color:var(--noir)}
+.btn--dark:hover,.btn--dark:focus-visible{background:var(--noir);color:var(--ivoire)}
+.prog{position:fixed;left:0;right:0;top:0;height:3px;z-index:130}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--or),var(--terra2),var(--sauge),var(--bleu));transform:scaleX(0);transform-origin:0 50%}
+
+.leaves,.cur{display:none}
+
+/* preloader */
+.pre{position:fixed;inset:0;z-index:400;display:grid;place-items:center;background:var(--noir)}
+.pre__in{display:grid;justify-items:center;gap:1.2rem}
+.pre__logo{font-family:var(--serif);font-size:clamp(4rem,16vw,9rem);line-height:1;letter-spacing:.04em;color:var(--champagne)}
+.pre__line{width:min(60vw,22rem);height:1px;background:linear-gradient(90deg,var(--terra2),var(--or),var(--sauge));transform:scaleX(0)}
+.pre__sub{font-family:var(--serif);font-style:italic;font-size:1.4rem;color:var(--champagne);opacity:0}
+.pre__n{font-size:.75rem;letter-spacing:.3em;color:var(--or);font-variant-numeric:tabular-nums}
+html:not(.js) .pre{display:none}
+
+/* curseur */
+.cur{position:fixed;left:0;top:0;z-index:260;width:46px;height:46px;margin:-23px 0 0 -23px;border:1px solid var(--champagne);border-radius:50%;pointer-events:none;opacity:0;mix-blend-mode:difference;place-items:center}
+.cur.on{opacity:1}
+.cur span{font-size:.5rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fff;opacity:0;white-space:nowrap}
+
+/* feuilles flottantes (couche fixe) */
+.leaves{position:fixed;inset:0;z-index:105;pointer-events:none;overflow:hidden}
+.lf{position:absolute;left:0;top:0;will-change:transform}
+.lf svg{display:block;width:100%;height:100%;overflow:visible}
+
+@keyframes drift{from{transform:translate3d(-4vw,2vh,0) scale(1)}to{transform:translate3d(6vw,-5vh,0) scale(1.25)}}
+
+/* ---------- 01 HERO ---------- */
+.hero{position:relative;background:var(--noir)}
+.hero__stick{position:relative;min-height:100svh;display:grid;align-items:end;padding:6.5rem var(--gut) 3rem;overflow:clip;
+  background:radial-gradient(60% 50% at 70% 10%,rgb(198 154 69/.16),transparent 70%),var(--noir)}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;opacity:.5;will-change:transform}
+.blob--a{width:38vw;aspect-ratio:1;left:-8vw;top:8%;background:rgb(198 154 69/.5);animation:drift 14s ease-in-out infinite alternate}
+.blob--b{width:30vw;aspect-ratio:1;right:6vw;bottom:-6%;background:rgb(224 118 74/.38);animation:drift 17s ease-in-out -4s infinite alternate-reverse}
+.blob--c{width:26vw;aspect-ratio:1;left:34vw;top:-10%;background:rgb(126 135 96/.4);animation:drift 19s ease-in-out -9s infinite alternate}
+/* fond : une coiffeuse au salon (photo du lot ; remplaçable par img/salon-esu.webp) */
+.hero__bg{position:absolute;left:-6%;top:-6%;z-index:0;width:112%;height:112%;max-width:none;object-fit:cover;object-position:50% 38%;filter:brightness(.62) saturate(.95);opacity:.65;pointer-events:none}
+.hero__bgfade{position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgb(16 14 11/.8),rgb(16 14 11/.2) 50%,rgb(16 14 11/.55)),linear-gradient(transparent 65%,var(--noir))}
+#dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero__fig{position:absolute;z-index:1;right:max(var(--gut),4vw);top:0;bottom:0;width:min(46vw,calc(100svh*.75));margin:auto 0;height:min(94svh,calc(46vw/.75));transform-origin:70% 62%;
+  --r:1;-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 calc(var(--r)*125% - 25%),transparent calc(var(--r)*125%));mask-image:linear-gradient(to bottom,#000 0,#000 calc(var(--r)*125% - 25%),transparent calc(var(--r)*125%))}
+.hero__fig img{width:100%;height:100%;object-fit:cover;box-shadow:0 40px 120px rgb(0 0 0/.6)}
+.hero__shine{position:absolute;inset:0;pointer-events:none;mix-blend-mode:soft-light;opacity:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,30%),rgb(255 226 150/.95),transparent 70%)}
+.beam{position:absolute;z-index:2;top:-5%;right:max(var(--gut),4vw);width:min(46vw,calc(100svh*.75));height:96svh;pointer-events:none;transform-origin:50% 0;opacity:.9;mix-blend-mode:screen;
+  background:linear-gradient(to bottom,rgb(255 238 200/.55),rgb(255 226 160/.16) 55%,transparent 90%);clip-path:polygon(38% 0,62% 0,112% 100%,-12% 100%);filter:blur(26px)}
+.hero__copy{position:relative;z-index:3;max-width:60rem}
+.hero__copy .eyebrow{margin-bottom:1rem}
+.hero h1{color:var(--champagne)}
+.hero h1 em{color:var(--ivoire)}
+.hero__lead{margin-top:1.6rem;max-width:26rem;opacity:.85}
+.ring{position:absolute;z-index:4;left:calc(var(--gut) + 1rem);top:7.5rem;width:clamp(6.5rem,10vw,9.5rem);aspect-ratio:1;color:var(--or)}
+.ring svg{width:100%;height:100%;animation:spin 22s linear infinite}
+.ring span{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:1.6rem}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cue{position:absolute;z-index:4;right:var(--gut);bottom:1.4rem;display:flex;align-items:center;gap:.8rem;font-size:.7rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--champagne)}
+.cue i{display:block;width:1px;height:3rem;background:var(--or);transform-origin:0 0;animation:cue 2.2s var(--ease) infinite}
+@keyframes cue{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+/* papier déchiré */
+.tear{position:absolute;left:0;right:0;top:-1px;height:clamp(2.5rem,6vw,5rem);transform:translateY(-99%);z-index:3;pointer-events:none;overflow:visible}
+.tear svg{display:block;width:106%;margin-left:-3%;height:100%;filter:drop-shadow(0 -6px 10px rgb(0 0 0/.35))}
+.tear path{fill:var(--ivoire)}
+
+/* ---------- 02 LA GRAINE (histoire épinglée + manifeste) ---------- */
+.man{position:relative;background:var(--ivoire);color:var(--noir);overflow-x:clip}
+.story{position:relative}
+.story__stick{position:relative;padding:clamp(5rem,12vw,9rem) var(--gut) 3rem;overflow:clip}
+.story__eb{color:#8a6a28;position:relative;z-index:3}
+.story__disc{position:absolute;left:50%;top:50%;width:min(90vw,90vh);aspect-ratio:1;margin:calc(min(90vw,90vh)/-2) 0 0 calc(min(90vw,90vh)/-2);border-radius:50%;background:radial-gradient(circle at 35% 30%,#e0764a,#a8421f);opacity:.9}
+.story__line{position:relative;z-index:2;font-family:var(--serif);font-size:clamp(3.4rem,13vw,13rem);line-height:.9;text-align:center;margin:1rem 0}
+.story__line em{color:var(--terra)}
+.story__line:nth-of-type(2) em{color:#8a6a28}
+.story__line:nth-of-type(3) em{color:#3f4a2c}
+.man__in{position:relative;z-index:2;max-width:78rem;margin:0 auto;padding:clamp(4rem,9vw,8rem) var(--gut) 0}
+.man__in::before,.man__in::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:-1}
+.man__in::before{width:42vw;aspect-ratio:1;left:-14vw;top:10%;background:rgb(224 118 74/.28)}
+.man__in::after{width:36vw;aspect-ratio:1;right:-12vw;bottom:0;background:rgb(126 135 96/.3)}
+.man__txt{font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,5.6vw,5.8rem);line-height:1.05;letter-spacing:-.01em}
+.man__txt em{color:var(--terra)}
+.man__row{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:2rem;margin:clamp(3rem,7vw,6rem) 0 clamp(3rem,6vw,5rem)}
+.count{display:flex;align-items:baseline;gap:1rem}
+.count b{font-family:var(--serif);font-weight:400;font-size:clamp(5rem,14vw,12rem);line-height:.8;color:var(--terra)}
+.count span{max-width:12rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem}
+.man__note{max-width:24rem;font-size:.95rem;opacity:.75}
+.band{position:relative;z-index:2;overflow:hidden;border-block:1px solid rgb(16 14 11/.2);padding:1rem 0;white-space:nowrap;background:var(--beige)}
+.band+.band{background:var(--terra);border-color:transparent}
+.band__t{display:inline-flex;will-change:transform}
+.band__t span{font-family:var(--serif);font-size:clamp(2.4rem,6vw,5.5rem);line-height:1;padding-right:2.5rem;color:transparent;-webkit-text-stroke:1px var(--noir)}
+.band__t span:nth-child(even){color:var(--terra);-webkit-text-stroke:0;font-style:italic}
+.band+.band .band__t span{-webkit-text-stroke:1px var(--ivoire)}
+.band+.band .band__t span:nth-child(even){color:var(--peche)}
+
+/* ---------- 03 GAMME ---------- */
+.gam{position:relative;background:var(--beige);color:var(--noir)}
+.gam__stick{position:relative;padding:4.5rem 0 3rem;overflow:clip}
+.gam__head{padding:0 var(--gut) 2rem}
+.gam__head .eyebrow{color:#8a6a28}
+.gam__idx{display:none;position:absolute;z-index:5;right:var(--gut);top:5.5rem;font-family:var(--serif);font-size:1.6rem}
+.item{position:relative;display:block;padding:0 var(--gut) 4rem;--acc:var(--terra)}
+.item__stage{position:relative;width:100%;aspect-ratio:4/5;margin-bottom:1.6rem}
+.item__blob{position:absolute;left:-10%;top:-8%;width:80%;aspect-ratio:1;pointer-events:none}
+.item__blob i{display:block;width:100%;height:100%;border-radius:50%;background:var(--acc);opacity:.5;filter:blur(2px);animation:drift 10s ease-in-out infinite alternate}
+.item__fig{position:absolute;inset:0;overflow:hidden;background:var(--noir2);box-shadow:0 30px 80px rgb(16 14 11/.3)}
+.item__fig img{position:absolute;width:100%;height:100%;object-fit:cover}
+.item__fig img.zoom{max-width:none;width:calc(var(--z)*100%);height:auto;left:calc(50% - var(--fx)*var(--z)*100%);top:calc(50% - var(--fy)*var(--z)*106.67%)}
+.item__num{position:absolute;right:-.05em;top:-.3em;z-index:2;font-family:var(--serif);font-size:clamp(6rem,14vw,14rem);line-height:1;color:transparent;-webkit-text-stroke:1px var(--acc);pointer-events:none}
+.item__txt{position:relative;max-width:30rem}
+.item__txt h3{font-family:var(--serif);font-weight:400;line-height:.95;letter-spacing:-.015em;font-size:clamp(2.6rem,5.4vw,5.6rem);margin-bottom:1.2rem;color:var(--acc)}
+.item__txt p+p{margin-top:.9rem}
+.item__meta{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin:1.4rem 0 1.8rem;font-size:.85rem;font-weight:600;letter-spacing:.06em}
+.item__meta span{padding-bottom:.2rem;border-bottom:1px solid rgb(16 14 11/.35)}
+.item q{display:block;margin-top:.8rem;font-family:var(--serif);font-style:italic;font-size:1.35rem;line-height:1.25;quotes:"« " " »"}
+
+/* ---------- 04 GALERIE ---------- */
+.gal{position:relative;background:var(--indigo);color:var(--ivoire)}
+.gal__stick{position:relative;padding:clamp(5rem,10vw,7rem) 0 3rem}
+.gal__head{padding:0 var(--gut) 2rem}
+.gal__track{display:flex;align-items:center;gap:clamp(1.2rem,3vw,3.5rem);padding:0 var(--gut) 1.5rem;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.card{position:relative;flex:none;padding:0;border:0;background:none;text-align:left;cursor:pointer;perspective:900px;scroll-snap-align:center;width:72vw;--g:198 154 69}
+.card__in{position:relative;display:block;overflow:hidden;transform-style:preserve-3d;box-shadow:0 30px 70px rgb(0 0 0/.55),0 0 60px rgb(var(--g)/.28);background:var(--noir)}
+.card img{width:100%;height:100%;object-fit:cover;transition:scale .8s var(--ease);translate:calc(var(--px,0)*1%) 0}
+.card:hover img,.card:focus-visible img{scale:1.06}
+.gal--on .card img{scale:1.14}
+.gal--on .card:hover img,.gal--on .card:focus-visible img{scale:1.2}
+.card .cap{display:block;margin-top:1rem;font-size:.75rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--champagne)}
+.card--a .card__in{aspect-ratio:1}.card--b .card__in{aspect-ratio:1126/1397}.card--c .card__in{aspect-ratio:1}.card--d .card__in{aspect-ratio:1}.card--e .card__in{aspect-ratio:736/1127}.card--f .card__in{aspect-ratio:736/985}.card--g .card__in{aspect-ratio:1}
+.card--a{--g:224 118 74}.card--b{--g:201 214 227}.card--c{--g:198 154 69}.card--d{--g:126 135 96}.card--e{--g:242 211 179}.card--f{--g:224 118 74}.card--g{--g:198 154 69}
+.gal__hint{display:flex;align-items:center;gap:1rem;padding:1rem var(--gut) 0;font-size:.72rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--champagne)}
+.gal__bar{width:min(30vw,14rem);height:1px;background:rgb(220 198 154/.3)}
+.gal__bar i{display:block;height:100%;background:var(--or);transform:scaleX(0);transform-origin:0 50%}
+.lb{position:fixed;inset:0;z-index:350;display:none;background:rgb(10 8 6/.92)}
+.lb.open{display:block}
+.lb img{position:fixed;object-fit:cover;box-shadow:0 30px 90px rgb(0 0 0/.7);max-width:none}
+.lb__x{position:fixed;right:1.2rem;top:1.2rem;z-index:2;width:3rem;height:3rem;border:1px solid var(--or);border-radius:50%;background:transparent;font-size:1.3rem;cursor:pointer}
+.lb__cap{position:fixed;left:0;right:0;bottom:1.2rem;text-align:center;font-size:.75rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--champagne)}
+
+/* ---------- 05 GESTE ---------- */
+.ges{position:relative;background:var(--terra);color:var(--ivoire)}
+.ges__stick{position:relative;padding:5rem var(--gut) 3rem}
+.ges__frame{position:relative;width:min(100%,32rem);aspect-ratio:736/981;margin:2rem auto;overflow:hidden;background:#d3d1cc;box-shadow:0 40px 100px rgb(0 0 0/.4)}
+.ges__frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 50%}
+.ges .eyebrow{color:var(--peche)}
+.ges__caps{position:relative;margin-top:1rem}
+.ges__cap{font-family:var(--serif);font-size:clamp(1.8rem,3.4vw,3.4rem);line-height:1.02;margin:.5rem 0}
+.ges__cap em{color:var(--peche)}
+.ges__l{text-align:left}
+
+/* ---------- 06 SOIN ---------- */
+.soin{position:relative;background:radial-gradient(80% 60% at 20% 20%,#274033,transparent 70%),linear-gradient(var(--emeraude),#0c140f);color:var(--ivoire);padding:clamp(6rem,12vw,11rem) var(--gut);overflow:clip}
+.soin .eyebrow{color:var(--champagne)}
+.soin__in{display:grid;grid-template-columns:1fr;gap:clamp(2rem,6vw,7rem);align-items:start;max-width:96rem;margin:0 auto}
+.soin__txt h2{margin:1rem 0 2rem}
+.gestes{display:grid;margin-top:2rem;border-top:1px solid rgb(220 198 154/.3)}
+.gestes li{position:relative;overflow:hidden;padding:1.1rem .6rem;border-bottom:1px solid rgb(220 198 154/.3);cursor:default}
+.gestes li::before{content:"";position:absolute;inset:0;z-index:0;background:var(--lc,var(--or));transform:scaleX(0);transform-origin:0 50%;transition:transform .6s var(--ease)}
+.gestes li:hover::before{transform:scaleX(1)}
+.gestes li>*{position:relative;z-index:1;transition:color .4s}
+.gestes li:hover>*{color:var(--noir)}
+.gestes b{font-family:var(--serif);font-weight:400;font-size:1.8rem;display:block}
+.gestes span{font-size:.92rem;opacity:.8}
+.soin__col{position:relative}
+.soin__a{width:88%;margin-left:auto;position:relative}
+.soin__b{width:60%;margin-top:-10%;position:relative}
+.soin__c{width:70%;margin:8% 0 0 auto;position:relative}
+.frame{position:relative;overflow:hidden;background:var(--noir)}
+.frame img{width:100%;height:100%;object-fit:cover}
+.drop{position:absolute;width:1.5%;aspect-ratio:.7;border-radius:50% 50% 55% 55%/62% 62% 40% 40%;background:radial-gradient(circle at 35% 30%,#fff3b8,#e1b43c 55%,#a8761d);pointer-events:none;opacity:0;left:49.6%;top:42.6%}
+.soin figcaption{margin-top:.8rem;font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--champagne)}
+
+/* ---------- 07 COMMANDE ---------- */
+.cmd{position:relative;background:radial-gradient(70% 60% at 50% 0,rgb(224 118 74/.2),transparent 70%),linear-gradient(var(--noir),var(--indigo));padding:clamp(6rem,12vw,10rem) var(--gut) clamp(3rem,6vw,5rem)}
+.cmd__in{max-width:90rem;margin:0 auto}
+.cmd h2{margin:1rem 0 3rem}
+.price{display:grid;border-top:1px solid rgb(220 198 154/.3)}
+.price li{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr auto;gap:.6rem 1rem;align-items:center;padding:1.3rem .8rem;border-bottom:1px solid rgb(220 198 154/.3)}
+.price li::before{content:"";position:absolute;inset:0;z-index:0;background:var(--pc,var(--or));opacity:.95;transform:scaleX(0);transform-origin:0 50%;transition:transform .6s var(--ease)}
+.price li:hover::before,.price li:focus-within::before{transform:scaleX(1)}
+.price li>*{position:relative;z-index:1;transition:color .4s}
+.price li:hover b,.price li:hover em,.price li:focus-within b,.price li:focus-within em{color:var(--noir)}
+.price li:hover .btn,.price li:focus-within .btn{color:var(--noir);border-color:var(--noir)}
+.price .btn{justify-self:start}
+.price b{font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,3vw,2.6rem)}
+.price em{opacity:.7;font-size:.9rem;grid-column:1/-1;order:3}
+.cmd__cta{display:flex;flex-wrap:wrap;gap:1rem;margin:3rem 0 0}
+
+/* ---------- FOOTER verre ---------- */
+.ft{position:relative;overflow:clip;background:linear-gradient(var(--indigo),#0b0e1d);padding:clamp(3rem,6vw,5rem) var(--gut) 2rem}
+.ft__b{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;opacity:.75}
+.ft__b--1{width:40vw;aspect-ratio:1;left:-8vw;top:-6vw;background:rgb(224 118 74/.6);animation:drift 15s ease-in-out infinite alternate}
+.ft__b--2{width:34vw;aspect-ratio:1;right:-6vw;top:10%;background:rgb(126 135 96/.55);animation:drift 18s ease-in-out -6s infinite alternate-reverse}
+.ft__b--3{width:30vw;aspect-ratio:1;left:35vw;bottom:-12vw;background:rgb(198 154 69/.55);animation:drift 21s ease-in-out -3s infinite alternate}
+.ft__glass{position:relative;overflow:hidden;max-width:90rem;margin:0 auto;padding:clamp(1.6rem,3.5vw,3rem);border:1px solid rgb(255 255 255/.18);border-radius:1.4rem;background:rgb(255 255 255/.07);-webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%);box-shadow:0 30px 80px rgb(0 0 0/.35),inset 0 1px 0 rgb(255 255 255/.25)}
+.ft__glass::before{content:"";position:absolute;top:0;bottom:0;left:-40%;width:30%;pointer-events:none;background:linear-gradient(100deg,transparent,rgb(255 255 255/.14),transparent);transform:skewX(-18deg);animation:sheen 7s ease-in-out infinite}
+@keyframes sheen{0%,55%{left:-40%}100%{left:130%}}
+.ft__glass>*{position:relative}
+.ft__cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:2rem 2.5rem}
+.ft__logo{font-family:var(--serif);font-size:2.2rem;line-height:1;letter-spacing:.05em}
+.ft__sub{margin-top:.5rem;font-family:var(--serif);font-style:italic;color:var(--champagne)}
+.ft h3{margin-bottom:.9rem;font-size:.72rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--champagne)}
+.ft li{margin:.4rem 0;font-size:.95rem}
+.ft li.ph{opacity:.6}
+.ft a:not(.ft__top){text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .4s var(--ease)}
+.ft a:not(.ft__top):hover,.ft a:not(.ft__top):focus-visible{background-size:100% 1px}
+.ft__legal{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem 2rem;margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgb(255 255 255/.16);font-size:.78rem}
+.ft__legal span{opacity:.8}
+.ft__top{display:inline-flex;align-items:center;justify-content:center;width:3rem;height:3rem;border:1px solid rgb(255 255 255/.4);border-radius:50%;background:rgb(255 255 255/.08);font-size:1.1rem;text-decoration:none;transition:background .3s,color .3s}
+.ft__top:hover,.ft__top:focus-visible{background:var(--or);color:var(--noir)}
+
+/* ---------- mise en page desktop ---------- */
+@media (min-width:900px){
+  .nav{display:flex}
+  .soin__in{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+  .soin__txt{position:sticky;top:7rem}
+  .item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(1.5rem,5vw,6rem)}
+  .item:nth-of-type(even){direction:rtl}
+  .item:nth-of-type(even)>*{direction:ltr}
+  .item__stage{justify-self:center;width:min(100%,32rem);margin-bottom:0}
+  .card{width:auto}
+  .card--a{width:min(44vh,34vw)}.card--b{width:min(46vh,32vw)}.card--c{width:min(58vh,40vw)}.card--d{width:min(46vh,34vw)}.card--e{width:min(48vh,30vw)}.card--f{width:min(40vh,32vw)}.card--g{width:min(50vh,40vw)}
+  .ges__stick{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:clamp(1rem,3vw,4rem)}
+  .ges__frame{margin:0;grid-column:2}
+  .ges__l{grid-column:1}
+  .ges__r{grid-column:3;max-width:22rem}
+  .price li{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto}
+  .price em{grid-column:auto;order:0}
+}
+@media (hover:hover) and (pointer:fine){ .cur{display:grid} }
+
+@media (max-width:899px){
+  .hero__stick{display:flex;flex-direction:column;padding-top:5.5rem}
+  .hero__fig{position:relative;right:auto;top:auto;bottom:auto;margin:1.2rem auto 0;width:min(84vw,calc(52svh*.75 + 14vw));height:auto;aspect-ratio:3/4;flex:none}
+  .beam{left:0;right:0;margin:0 auto;width:min(84vw,calc(52svh*.75 + 14vw));top:3rem;height:70svh}
+  .hero__copy{margin-top:-.5rem;text-shadow:0 2px 24px rgb(16 14 11/.8)}
+  .hero__lead{margin-top:.9rem}
+  .ring{left:auto;right:var(--gut);top:6rem;width:5rem}
+  .cue{display:none}
+  body::after{mix-blend-mode:normal;opacity:.04}
+  .blob{filter:blur(50px)}
+  .item{padding-bottom:3.5rem}
+  .item__stage{max-width:30rem;margin-inline:auto}
+  .price li{grid-template-columns:1fr auto}
+}
+
+/* ---------- mode animé (JS + GSAP) : épinglages ---------- */
+html.anim .hero{height:190svh}
+html.anim .hero__stick{position:sticky;top:0;height:100svh;min-height:0}
+html.anim .story{height:380vh}
+html.anim .story__stick{position:sticky;top:0;height:100svh;padding:0}
+html.anim .story__eb{position:absolute;left:var(--gut);top:5.5rem}
+html.anim .story__line{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);margin:0;padding:0 var(--gut)}
+html.anim .ges{height:520vh}
+html.anim .ges__stick{position:sticky;top:0;height:100svh;padding:0 var(--gut);display:block;overflow:clip}
+html.anim .ges__frame{position:absolute;left:50%;top:0;height:100svh;width:auto;max-width:none;aspect-ratio:736/981;margin:0;transform:translateX(-50%)}
+html.anim .ges__l{position:absolute;left:var(--gut);top:6rem;z-index:3;max-width:max(11rem,calc((100vw - 100svh*.75)/2 - var(--gut)*1.6))}
+html.anim .ges__r{position:absolute;right:var(--gut);bottom:3rem;z-index:3;max-width:max(10rem,calc((100vw - 100svh*.75)/2 - var(--gut)*1.6))}
+html.anim .ges__l .h-xl{font-size:clamp(2.6rem,5.4vw,6rem)}
+html.anim .ges__cap{font-size:clamp(1.5rem,2.5vw,2.6rem)}
+html.anim .ges__caps{display:grid}
+html.anim .ges__cap{grid-area:1/1}
+html.anim .gam{height:420vh}
+html.anim .gam__stick{position:sticky;top:0;height:100svh;padding:0}
+html.anim .gam__head{position:absolute;z-index:5;left:var(--gut);top:5.5rem;padding:0}
+html.anim .gam__idx{display:block}
+html.anim .item{position:absolute;inset:0;padding:8rem var(--gut) 3rem;align-content:center}
+html.anim .item__stage{height:min(70svh,calc((100vw - 2*var(--gut) - 6rem)/2*1.25));width:auto}
+html.anim .gal__stick{position:sticky;top:0;height:100svh;overflow:clip;display:flex;align-items:center;padding:0}
+html.anim .gal__head{position:absolute;left:0;top:0;z-index:3;padding-top:5.5rem;padding-bottom:0}
+html.anim .gal__track{overflow:visible;scroll-snap-type:none;padding:6.5rem var(--gut) 0;will-change:transform}
+html.anim .gal__hint{position:absolute;left:0;bottom:2rem;padding-top:0}
+@media (min-width:900px){
+  html.anim .card--c{width:min(46vh,34vw)}
+  html.anim .card:nth-child(odd){margin-top:-2vh}
+  html.anim .card:nth-child(even){margin-top:8vh}
+}
+@media (max-width:899px){
+  html.anim .item{display:flex;flex-direction:column;justify-content:center;gap:1.1rem;padding:6.8rem var(--gut) 2rem}
+  html.anim .item__stage{flex:none;height:min(34svh,320px);aspect-ratio:4/5;margin:0 auto}
+  html.anim .item__txt{max-width:none}
+  html.anim .item__txt h3{font-size:clamp(2.2rem,10vw,3rem);margin-bottom:.6rem}
+  html.anim .item__txt p{font-size:.95rem}
+  html.anim .item__meta{margin:.7rem 0 .9rem}
+  html.anim .item q{font-size:1.15rem;margin-top:.5rem}
+}
+@media (max-width:899px) and (max-height:760px){ html.anim .item .tiny{display:none} }
+@media (max-width:899px) and (max-height:700px){ html.anim .item__stage{height:27svh} html.anim .item{gap:.8rem} }
+@media (max-width:899px){
+  html.anim .ges{height:440vh}
+  html.anim .ges__frame{left:0;width:100%;height:100svh;aspect-ratio:auto;transform:none}
+  html.anim .ges__l,html.anim .ges__r{left:var(--gut);right:var(--gut);max-width:none;color:var(--ivoire);text-shadow:0 1px 18px rgb(0 0 0/.75)}
+  html.anim .ges__r{bottom:2rem}
+  html.anim .ges__l{top:5.5rem}
+  html.anim .ges .eyebrow{color:var(--champagne)}
+  html.anim .ges__stick::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(rgb(60 20 8/.72),transparent 38%,transparent 58%,rgb(60 20 8/.78))}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .ring svg,.cue i,.blob,.item__blob i,.ft__b,.ft__glass::before{animation:none}
+}
+</style>
+</head>
+
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+
+<div class="pre" id="pre" aria-hidden="true">
+  <div class="pre__in">
+    <!-- LOGO PROVISOIRE : mot-symbole en texte. À remplacer par le fichier officiel (SVG/PNG transparent). -->
+    <div class="pre__logo" id="preLogo">ÉSÚ</div>
+    <div class="pre__line" id="preLine"></div>
+    <div class="pre__sub" id="preSub">Ça pousse</div>
+    <div class="pre__n"><span id="preN">0</span> %</div>
+  </div>
+</div>
+
+<div class="cur" id="cur" aria-hidden="true"><span id="curT"></span></div>
+<div class="leaves" id="leaves" aria-hidden="true"></div>
+
+<header class="hd" id="hd">
+  <a class="logo" href="#univers" aria-label="ÉSÚ, retour en haut">ÉSÚ</a>
+  <nav class="nav" aria-label="Navigation principale">
+    <a href="#manifeste">Manifeste</a>
+    <a href="#gamme">La gamme</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#geste">Le geste</a>
+    <a href="#soin">Le soin</a>
+  </nav>
+  <a class="btn btn--solid mag" href="#commande">Commander</a>
+</header>
+
+<main id="contenu">
+
+<!-- I · HERO -->
+<section class="hero" id="univers" aria-labelledby="h1">
+  <div class="hero__stick" id="heroStick">
+    <img class="hero__bg" id="heroBg" src="img/salon-esu.webp" alt="" aria-hidden="true" width="1254" height="1254" fetchpriority="low">
+    <span class="hero__bgfade" aria-hidden="true"></span>
+    <span class="blob blob--a" aria-hidden="true"></span><span class="blob blob--b" aria-hidden="true"></span><span class="blob blob--c" aria-hidden="true"></span>
+    <canvas id="dust" aria-hidden="true"></canvas>
+        <div class="beam" id="beam" aria-hidden="true"></div>
+    <figure class="hero__fig" id="heroFig">
+      <img id="heroImg" src="img/gamme-complete.webp" width="1152" height="1536" fetchpriority="high"
+           alt="La gamme ÉSÚ posée sur du marbre : champoing et après-shampoing à pompe dorée, deux huiles pousse-cheveux à pipette et un baume.">
+      <span class="hero__shine" id="shine"></span>
+    </figure>
+    <div class="ring" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+        <text font-family="Hanken Grotesk, sans-serif" font-size="15" font-weight="700" letter-spacing="5.2" fill="currentColor"><textPath href="#circ">ÇA POUSSE · ÉSÚ · ÇA POUSSE · ÉSÚ · </textPath></text></svg>
+      <span>É</span>
+    </div>
+    <div class="hero__copy" id="heroCopy">
+      <p class="eyebrow" id="heroEy">I — Dans l’ombre · Le pousse-cheveux</p>
+      <h1 class="h-xxl" id="h1">Ça <em>pousse.</em></h1>
+      <p class="hero__lead" id="heroLead">Champoing, après-shampoing, huile et baume : la gamme ÉSÚ, en noir et or. <span class="tag">texte provisoire</span></p>
+    </div>
+    <div class="cue" id="cue" aria-hidden="true">Défiler<i></i></div>
+  </div>
+</section>
+
+<!-- II · LA GRAINE : histoire épinglée, puis manifeste -->
+<section class="man" id="manifeste" aria-labelledby="storyT">
+  <div class="tear" aria-hidden="true"><svg id="tearSvg" viewBox="0 0 1000 60" preserveAspectRatio="none"><path id="tearPath" d=""/></svg></div>
+  <div class="story" id="story">
+    <div class="story__stick">
+      <p class="eyebrow story__eb">II — La graine</p>
+      <h2 class="sr-only" id="storyT">Une graine, de la lumière, et ça pousse</h2>
+      <div class="story__disc" id="disc" aria-hidden="true"></div>
+      <p class="story__line" id="sl1" aria-hidden="true">Une <em>graine.</em></p>
+      <p class="story__line" id="sl2" aria-hidden="true">De la <em>lumière.</em></p>
+      <p class="story__line" id="sl3" aria-hidden="true">Et ça <em>pousse.</em></p>
+    </div>
+  </div>
+  <div class="man__in">
+    <h3 class="man__txt" id="manT">Quatre soins pensés comme des objets précieux. Un seul mot d’ordre : <em>ça pousse.</em></h3>
+    <div class="man__row">
+      <div class="count"><b id="cnt" data-to="4">4</b><span>soins dans la gamme : champoing, après-shampoing, huile, baume</span></div>
+      <p class="man__note"><span class="tag">texte provisoire</span><br>Remplacer par le manifeste réel de la marque.</p>
+    </div>
+  </div>
+  <div class="band" aria-hidden="true"><div class="band__t" id="band1"></div></div>
+  <div class="band" aria-hidden="true"><div class="band__t" id="band2"></div></div>
+</section>
+
+<!-- III · GAMME -->
+<section class="gam" id="gamme" aria-labelledby="gamT">
+  <div class="gam__stick" id="gamStick">
+    <div class="gam__head"><p class="eyebrow">III — La gamme</p><h2 class="sr-only" id="gamT">La gamme ÉSÚ</h2></div>
+    <p class="gam__idx" aria-hidden="true"><span id="gamN">01</span> / 04</p>
+
+    <article class="item" data-i="0" style="--acc:#2c4a73">
+      <div class="item__stage"><span class="item__blob" aria-hidden="true"><i></i></span>
+        <figure class="item__fig"><img src="img/champoing-douche.webp" width="1126" height="1397" loading="lazy" style="object-position:30% 70%"
+          alt="Une femme sous la douche, les cheveux couverts de mousse, serre contre elle un flacon de champoing ÉSÚ noir à couronne végétale."></figure>
+        <span class="item__num" aria-hidden="true">01</span></div>
+      <div class="item__txt">
+        <h3>Champoing</h3>
+        <p>Flacon à pompe, étiquette noire ornée d’une couronne végétale et d’une feuille dorée.</p>
+        <div class="item__meta"><span>Contenance : à renseigner</span><span>Prix : à renseigner</span></div>
+        <a class="btn btn--dark mag" data-order="Champoing ÉSÚ" href="#commande">Commander</a>
+        <p class="tiny" style="margin-top:1rem">Texte provisoire. L’étiquette indique « 500mg » : unité à confirmer par la marque.</p>
+      </div>
+    </article>
+
+    <article class="item" data-i="1" style="--acc:#4f5a3a">
+      <div class="item__stage"><span class="item__blob" aria-hidden="true"><i></i></span>
+        <figure class="item__fig"><img class="zoom" style="--z:1.5;--fx:.66;--fy:.46" src="img/gamme-complete.webp" width="1152" height="1536" loading="lazy"
+          alt="L’après-shampoing ÉSÚ, flacon noir à pompe dorée, à côté du champoing."></figure>
+        <span class="item__num" aria-hidden="true">02</span></div>
+      <div class="item__txt">
+        <h3>Après-shampoing</h3>
+        <p>Même flacon, même couronne végétale : il se range à côté du champoing.</p>
+        <div class="item__meta"><span>Contenance : à renseigner</span><span>Prix : à renseigner</span></div>
+        <a class="btn btn--dark mag" data-order="Après-shampoing ÉSÚ" href="#commande">Commander</a>
+        <p class="tiny" style="margin-top:1rem">Texte provisoire. Ne rien affirmer sur l’usage sans validation de la marque.</p>
+      </div>
+    </article>
+
+    <article class="item" data-i="2" style="--acc:#a8421f">
+      <div class="item__stage"><span class="item__blob" aria-hidden="true"><i></i></span>
+        <figure class="item__fig"><img src="img/huile-dos.webp" width="1254" height="1254" loading="lazy" style="object-position:50% 45%"
+          alt="Vue de dos d’une femme à la coiffure afro volumineuse tenant entre ses mains un flacon d’huile ÉSÚ à pipette dorée."></figure>
+        <span class="item__num" aria-hidden="true">03</span></div>
+      <div class="item__txt">
+        <h3>L’huile</h3>
+        <p>Flacon en verre, pipette au bouchon doré, étiquette noire et or.</p>
+        <q>Favorise la pousse · Nourrit et fortifie</q>
+        <div class="item__meta"><span>Contenance : à renseigner</span><span>Prix : à renseigner</span></div>
+        <a class="btn btn--dark mag" data-order="Huile pousse-cheveux ÉSÚ" href="#commande">Commander</a>
+        <p class="tiny" style="margin-top:1rem">Mentions reprises de l’étiquette, à valider par la marque.</p>
+      </div>
+    </article>
+
+    <article class="item" data-i="3" style="--acc:#7a5a1c">
+      <div class="item__stage"><span class="item__blob" aria-hidden="true"><i></i></span>
+        <figure class="item__fig"><img src="img/baume-main.webp" width="1151" height="1050" loading="lazy" style="object-position:50% 40%"
+          alt="Un pot de baume pousse-cheveux ÉSÚ, noir et or, tenu dans une main."></figure>
+        <span class="item__num" aria-hidden="true">04</span></div>
+      <div class="item__txt">
+        <h3>Le baume</h3>
+        <p>Pot noir, étiquette dorée. Ingrédients imprimés : beurre de karité, poudre de chébé, huile de coco.</p>
+        <q>Accélère la pousse · Nourrit et fortifie · 100% naturel</q>
+        <div class="item__meta"><span>Contenance : à renseigner</span><span>Prix : à renseigner</span></div>
+        <a class="btn btn--dark mag" data-order="Baume pousse-cheveux ÉSÚ" href="#commande">Commander</a>
+        <p class="tiny" style="margin-top:1rem">Mentions reprises de l’étiquette, à valider par la marque. Photo recadrée pour retirer un filigrane.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- IV · GALERIE HORIZONTALE -->
+<section class="gal" id="galerie" aria-labelledby="galT">
+  <div class="gal__wrap" id="galWrap">
+    <div class="gal__stick" id="galStick">
+      <div class="gal__head">
+        <p class="eyebrow" style="color:var(--terra2)">IV — Instants</p>
+        <h2 class="h-lg" id="galT" style="margin-top:.6rem">La vie autour</h2>
+      </div>
+      <div class="gal__track" id="galTrack">
+        <button class="card card--c tilt" type="button" data-cap="Au salon" data-cursor="Voir"><span class="card__in"><img src="img/salon-esu.webp" width="1254" height="1254" loading="lazy" alt="Dans un salon, une coiffeuse en tablier ÉSÚ lave les cheveux d’une cliente ; flacons et serviette ÉSÚ visibles sur l’étagère."></span><span class="cap">Au salon</span></button>
+        <button class="card card--b tilt" type="button" data-cap="Sous la douche" data-cursor="Voir"><span class="card__in"><img src="img/champoing-douche.webp" width="1126" height="1397" loading="lazy" alt="Profil d’une femme sous la douche, cheveux couverts de mousse, un flacon de champoing ÉSÚ contre l’épaule."></span><span class="cap">Sous la douche</span></button>
+        <button class="card card--a tilt" type="button" data-cap="La gamme" data-cursor="Voir"><span class="card__in"><img src="img/gamme-podium.webp" width="1152" height="1536" loading="lazy" style="object-position:50% 55%" alt="Les produits ÉSÚ empilés sur un podium blanc devant un fond de marbre."></span><span class="cap">La gamme</span></button>
+        <button class="card card--e tilt" type="button" data-cap="Au cuir chevelu" data-cursor="Voir"><span class="card__in"><img src="img/pipette-afro.webp" width="736" height="1127" loading="lazy" alt="Une femme tient une pipette d’huile au-dessus de la raie de ses cheveux afro."></span><span class="cap">Au cuir chevelu</span></button>
+        <button class="card card--g tilt" type="button" data-cap="L’huile" data-cursor="Voir"><span class="card__in"><img src="img/huile-dos.webp" width="1254" height="1254" loading="lazy" alt="Vue de dos, une coiffure afro volumineuse et un flacon d’huile ÉSÚ tenu entre deux mains."></span><span class="cap">L’huile</span></button>
+        <button class="card card--f tilt" type="button" data-cap="Gros plan" data-cursor="Voir"><span class="card__in"><img src="img/pipette-locks.webp" width="736" height="985" loading="lazy" alt="Gros plan d’une pipette laissant tomber de l’huile sur la raie d’une coiffure en locks."></span><span class="cap">Gros plan</span></button>
+        <button class="card card--d tilt" type="button" data-cap="Le lavage" data-cursor="Voir"><span class="card__in"><img src="img/salon-blanc.webp" width="736" height="736" loading="lazy" alt="Une cliente allongée au bac à shampoing, la tête couverte de mousse."></span><span class="cap">Le lavage</span></button>
+      </div>
+      <div class="gal__hint" aria-hidden="true"><span>Défiler</span><span class="gal__bar"><i id="galBar"></i></span><span>Toucher pour agrandir</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- V · LE GESTE -->
+<section class="ges" id="geste" aria-labelledby="gesT">
+  <div class="ges__stick" id="gesStick">
+    <div class="ges__l"><p class="eyebrow">V — Le geste</p><h2 class="h-xl" id="gesT">Le <em>geste</em></h2>
+      <div class="ges__caps" aria-hidden="true"><p class="ges__cap" id="gc1">Tout part de la <em>racine.</em></p><p class="ges__cap" id="gc2">Le long de la <em>mèche.</em></p><p class="ges__cap" id="gc3">Jusqu’à la <em>lumière.</em></p></div>
+    </div>
+    <div class="ges__frame" id="gesFrame">
+      <img id="gesImg" src="img/cheveu-tire.webp" width="736" height="981" loading="lazy"
+        alt="Une femme de dos lève le bras et tient une mèche de cheveux tendue vers le haut, devant un mur clair.">
+    </div>
+    <div class="ges__r"><p>Texte provisoire : décrire ici le geste réel de la marque.</p><p class="tiny" style="margin-top:.8rem">Le mouvement suit la mèche, de la tête vers la main ; l’image elle-même n’est pas déformée.</p></div>
+  </div>
+</section>
+
+<!-- VI · LE SOIN -->
+<section class="soin" id="soin" aria-labelledby="soinT">
+  <div class="soin__in">
+    <div class="soin__txt">
+      <p class="eyebrow">VI — Le soin</p>
+      <h2 class="h-xl" id="soinT">Prendre soin</h2>
+      <p>Trois moments, présentés sans ordre imposé. <span class="tag">texte provisoire</span></p>
+      <ul class="gestes">
+        <li style="--lc:#7E8760"><b>Laver</b><span>Champoing et après-shampoing.</span></li>
+        <li style="--lc:#E0764A"><b>Appliquer</b><span>L’huile, goutte à goutte, sur le cuir chevelu.</span></li>
+        <li style="--lc:#C9D6E3"><b>Nourrir</b><span>Le baume, du bout des doigts.</span></li>
+      </ul>
+      <p class="tiny" style="margin-top:1.4rem">Descriptions à faire valider : aucun mode d’emploi n’a été fourni.</p>
+    </div>
+    <div class="soin__col">
+      <figure class="soin__a" data-speed="0.9"><div class="frame" style="aspect-ratio:736/1127"><img src="img/pipette-afro.webp" width="736" height="1127" loading="lazy" alt="Une femme laisse tomber une goutte d’huile sur sa raie."><span class="drop" id="drop"></span></div><figcaption>Appliquer</figcaption></figure>
+      <figure class="soin__b" data-speed="1.25"><div class="frame" style="aspect-ratio:736/985"><img src="img/pipette-locks.webp" width="736" height="985" loading="lazy" alt="Gros plan d’une pipette d’huile sur une coiffure en locks."></div><figcaption>Gros plan</figcaption></figure>
+      <figure class="soin__c" data-speed="1"><div class="frame" style="aspect-ratio:1"><img src="img/salon-blanc.webp" width="736" height="736" loading="lazy" alt="Lavage des cheveux au bac, la tête couverte de mousse."></div><figcaption>Laver</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- VII · COMMANDE -->
+<section class="cmd" id="commande" aria-labelledby="cmdT">
+  <div class="cmd__in">
+    <p class="eyebrow">VII — À vous</p>
+    <h2 class="h-xl" id="cmdT">Commander</h2>
+    <ul class="price" id="priceList">
+      <li style="--pc:#C9D6E3"><b>Champoing</b><a class="btn mag" data-order="Champoing ÉSÚ" href="#commande">WhatsApp</a><em>Prix et contenance : à renseigner</em></li>
+      <li style="--pc:#D5DDBE"><b>Après-shampoing</b><a class="btn mag" data-order="Après-shampoing ÉSÚ" href="#commande">WhatsApp</a><em>Prix et contenance : à renseigner</em></li>
+      <li style="--pc:#F2D3B3"><b>Huile pousse-cheveux</b><a class="btn mag" data-order="Huile pousse-cheveux ÉSÚ" href="#commande">WhatsApp</a><em>Prix et contenance : à renseigner</em></li>
+      <li style="--pc:#DCC69A"><b>Baume pousse-cheveux</b><a class="btn mag" data-order="Baume pousse-cheveux ÉSÚ" href="#commande">WhatsApp</a><em>Prix et contenance : à renseigner</em></li>
+    </ul>
+    <div class="cmd__cta">
+      <a class="btn btn--solid mag" id="waMain" data-order="" href="#commande">Écrire sur WhatsApp</a>
+      <p class="tiny" id="waNote" style="align-self:center">Réponse sur WhatsApp.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft" id="contact">
+  <span class="ft__b ft__b--1" aria-hidden="true"></span><span class="ft__b ft__b--2" aria-hidden="true"></span><span class="ft__b ft__b--3" aria-hidden="true"></span>
+  <div class="ft__glass" id="ftGlass">
+    <div class="ft__cols">
+      <div><div class="ft__logo">ÉSÚ</div><p class="ft__sub">Ça pousse</p></div>
+      <div><h3>Explorer</h3><ul><li><a href="#manifeste">Manifeste</a></li><li><a href="#gamme">La gamme</a></li><li><a href="#galerie">Galerie</a></li><li><a href="#soin">Le soin</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li>Téléphone : <a href="tel:+22996733241">+229 96 73 32 41</a></li><li>Adresse : Porto-Novo</li></ul></div>
+      <div><h3>Réseaux</h3><ul><li><a href="https://www.tiktok.com/@drmbeauty1" target="_blank" rel="noopener">TikTok : @drmbeauty1</a></li></ul></div>
+    </div>
+    <div class="ft__legal">
+      <span>© ÉSÚ — tous droits réservés (à confirmer)</span>
+      <span>Mentions légales : à renseigner · Textes de narration provisoires</span>
+      <a class="ft__top mag" href="#univers" id="toTop" aria-label="Retour en haut">↑</a>
+    </div>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie" aria-hidden="true">
+  <button class="lb__x" id="lbX" type="button" aria-label="Fermer la photo">×</button>
+  <div class="lb__cap" id="lbCap"></div>
+</div>
+
+<!-- Dépendances : versions précises. À confirmer au premier lancement (voir LISEZMOI). -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+
+<script>
+/* ===== À RENSEIGNER ===== */
+const CONFIG = {
+  whatsapp: "22996733241",            // numéro au format international, chiffres seuls
+  message:  "Bonjour ÉSÚ, je souhaite commander : "
+};
+/* ======================== */
+
+(function(){
+"use strict";
+const root = document.documentElement;
+root.classList.add("js");
+const $  = (s,c=document)=>c.querySelector(s);
+const $$ = (s,c=document)=>Array.from(c.querySelectorAll(s));
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const fine   = matchMedia("(hover:hover) and (pointer:fine)").matches;
+const hasLibs = !!(window.gsap && window.ScrollTrigger);
+let lenis=null, scrollVel=0, scrollDir=1, started=false, built=false;
+
+/* ---------- commande WhatsApp ---------- */
+(function(){
+  const num=(CONFIG.whatsapp||"").replace(/\D/g,"");
+  $$("[data-order]").forEach(a=>{
+    if(!num){
+      if(a.closest("#commande")){
+        a.setAttribute("aria-disabled","true");
+        a.setAttribute("title","Numéro WhatsApp à renseigner");
+        a.addEventListener("click",e=>e.preventDefault());
+      }
+    }else{
+      a.href="https://wa.me/"+num+"?text="+encodeURIComponent(CONFIG.message+(a.dataset.order||"").trim());
+      a.target="_blank"; a.rel="noopener";
+    }
+  });
+  if(num){ const n=$("#waNote"); if(n) n.textContent="Réponse sur WhatsApp."; }
+})();
+
+/* ---------- papier déchiré (tracé déterministe) ---------- */
+(function(){
+  let s=7; const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+  let d="M0,60 L0,34"; let x=0;
+  while(x<1000){ x+=6+rnd()*16; d+=" L"+Math.min(x,1000).toFixed(1)+","+(8+rnd()*34).toFixed(1); }
+  d+=" L1000,60 Z"; const p=$("#tearPath"); if(p) p.setAttribute("d",d);
+})();
+
+/* ---------- bandeaux défilants ---------- */
+(function(){
+  const fill=(id,words)=>{ const t=$(id); if(!t) return; const u=words.map(w=>"<span>"+w+"</span>").join(""); t.innerHTML=u+u+u+u; };
+  fill("#band1",["Ça pousse","ÉSÚ","Le pousse-cheveux","ÉSÚ"]);
+  fill("#band2",["Noir","Or","Ivoire","Sauge","Terracotta"]);
+})();
+
+/* ---------- version statique (sans GSAP ou mouvement réduit) ---------- */
+if(!hasLibs || reduce){
+  root.classList.add("static");
+  const p0=$("#pre"); if(p0) p0.remove();
+  if(!hasLibs) console.warn("GSAP indisponible : version statique affichée.");
+  initLightbox(false); initToTop(false); initNavActive();
+  return;
+}
+
+/* ---------- GSAP ---------- */
+root.classList.add("anim");
+gsap.registerPlugin(ScrollTrigger);
+gsap.ticker.lagSmoothing(0);
+
+if(window.Lenis){
+  lenis=new Lenis({lerp:.09,smoothWheel:true});
+  lenis.on("scroll",e=>{ ScrollTrigger.update(); scrollVel=e.velocity||0; if(scrollVel) scrollDir=scrollVel>0?1:-1; });
+  gsap.ticker.add(t=>lenis.raf(t*1000));
+}
+function goTo(target){ if(lenis) lenis.scrollTo(target,{duration:1.4,easing:t=>1-Math.pow(1-t,4)}); else if(typeof target==="number") window.scrollTo({top:target,behavior:"smooth"}); else target.scrollIntoView({behavior:"smooth"}); }
+$$('a[href^="#"]').forEach(a=>{
+  a.addEventListener("click",e=>{
+    const h=a.getAttribute("href"); if(h==="#"||a.hasAttribute("aria-disabled")) return;
+    const el=document.querySelector(h); if(!el) return; e.preventDefault(); goTo(h==="#univers"?0:el);
+  });
+});
+
+/* découpes de texte (sans plugin payant) */
+function wrapChars(part){
+  const ws=document.createElement("span"); ws.className="w";
+  Array.from(part).forEach(ch=>{ const m=document.createElement("span"); m.className="c-mask"; const c=document.createElement("span"); c.className="c"; c.textContent=ch; m.appendChild(c); ws.appendChild(m); });
+  return ws;
+}
+function splitChars(el){
+  const label=el.textContent; const nodes=Array.from(el.childNodes); el.textContent="";
+  el.setAttribute("aria-label",label);
+  nodes.forEach(n=>{
+    const host=n.nodeType===3?document.createElement("span"):n.cloneNode(false);
+    host.setAttribute("aria-hidden","true");
+    n.textContent.split(/(\s+)/).forEach(part=>{
+      if(part==="") return;
+      if(/^\s+$/.test(part)){ host.appendChild(document.createTextNode(part)); return; }
+      host.appendChild(wrapChars(part));
+    });
+    el.appendChild(host);
+  });
+  return $$(".c",el);
+}
+function splitWords(el){
+  const label=el.textContent; const nodes=Array.from(el.childNodes); el.textContent="";
+  el.setAttribute("aria-label",label); const out=[];
+  nodes.forEach(n=>{
+    const host=n.nodeType===3?el:el.appendChild(n.cloneNode(false)); if(n.nodeType!==3) host.setAttribute("aria-hidden","true");
+    n.textContent.split(/(\s+)/).forEach(part=>{
+      if(part==="") return;
+      if(/^\s+$/.test(part)){ host.appendChild(document.createTextNode(part)); return; }
+      const s=document.createElement("span"); s.className="wd"; s.textContent=part; if(n.nodeType===3) s.setAttribute("aria-hidden","true"); host.appendChild(s); out.push(s);
+    });
+  });
+  return out;
+}
+
+/* progression globale */
+ScrollTrigger.create({start:0,end:"max",onUpdate:s=>{
+  $("#progBar").style.transform="scaleX("+s.progress.toFixed(4)+")";
+}});
+
+/* ---------- état initial du hero ---------- */
+const heroFig=$("#heroFig"), beam=$("#beam");
+const h1chars=splitChars($("#h1"));
+const logoChars=splitChars($("#preLogo"));
+const mask={r:0};
+function setR(v){ heroFig.style.setProperty("--r",v.toFixed(4)); }
+setR(0);
+gsap.set(h1chars,{yPercent:115});
+gsap.set(["#heroEy","#heroLead",".ring","#cue","#heroBg"],{autoAlpha:0});
+gsap.set("#hd",{yPercent:-100,autoAlpha:0});
+gsap.set(beam,{autoAlpha:0,scaleY:.25});
+gsap.set(logoChars,{yPercent:110});
+
+/* ---------- préchargeur : le logo se construit ---------- */
+const heroImg=$("#heroImg");
+const pn=$("#preN"), prog={v:0};
+const imgReady=new Promise(res=>{ if(heroImg.complete&&heroImg.naturalWidth) res(); else { heroImg.addEventListener("load",res,{once:true}); heroImg.addEventListener("error",res,{once:true}); }});
+const fontsReady=(document.fonts&&document.fonts.ready)?Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,2500))]):Promise.resolve();
+const hardStop=new Promise(r=>setTimeout(r,5000));
+const pre=gsap.timeline();
+pre.to(logoChars,{yPercent:0,duration:1,ease:"power4.out",stagger:.12})
+   .to("#preLine",{scaleX:1,duration:1.1,ease:"power3.inOut"},"-=.6")
+   .to("#preSub",{opacity:1,duration:.8},"-=.5")
+   .to(prog,{v:100,duration:1.8,ease:"power1.inOut",onUpdate:()=>{ pn.textContent=Math.round(prog.v); }},0.2);
+const preDone=new Promise(res=>pre.eventCallback("onComplete",res));
+const assets=Promise.race([Promise.all([imgReady,fontsReady]),hardStop]);
+Promise.all([assets,preDone]).then(startSite);
+setTimeout(()=>{ if(!started) startSite(); },9000);   // filet de sécurité
+
+function startSite(){
+  if(started) return; started=true;
+  const T=gsap.timeline({defaults:{ease:"power3.out"}});
+  T.to("#pre",{yPercent:-100,duration:1,ease:"power4.inOut"})
+   .set("#pre",{display:"none"})
+   .to(beam,{autoAlpha:1,scaleY:1,duration:1.4,ease:"power2.out"},"-=.5")
+   .to(mask,{r:1,duration:3,ease:"power2.inOut",onUpdate:()=>setR(mask.r)},"-=1.1")
+   .fromTo(beam,{rotation:-9},{rotation:9,duration:2.4,ease:"sine.inOut",yoyo:true,repeat:1},"-=2.8")
+   .to(beam,{opacity:.55,rotation:0,duration:1.4,ease:"power1.inOut"},"-=.2")
+   .to("#heroBg",{autoAlpha:.65,duration:2.6},"-=2.6")
+   .to(h1chars,{yPercent:0,duration:1.1,stagger:.05,ease:"power4.out"},"-=1.8")
+   .to(["#heroEy","#heroLead"],{autoAlpha:1,y:0,duration:1,stagger:.15},"-=.9")
+   .to(["#hd",".ring","#cue"],{autoAlpha:1,yPercent:0,duration:1},"-=.9");
+  T.add(()=>{ setR(1); buildScroll(); ScrollTrigger.refresh(); });
+}
+
+/* ---------- poussière d'or (canvas) ---------- */
+function startDust(){
+  const c=$("#dust"); if(!c||!c.getContext) return; const ctx=c.getContext("2d"); let W=0,H=0; const dpr=Math.min(devicePixelRatio||1,1.5);
+  const cols=["255,224,150","255,236,200","240,150,110","190,205,160","255,210,120","201,214,227"];
+  const N=innerWidth<900?16:44; const ps=[]; let vis=true, mx=0;
+  function size(){ W=c.clientWidth; H=c.clientHeight; c.width=W*dpr; c.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); }
+  size(); addEventListener("resize",size);
+  for(let i=0;i<N;i++) ps.push({x:Math.random()*W,y:Math.random()*H,r:.6+Math.random()*2.2,v:.15+Math.random()*.55,ph:Math.random()*6.28,a:.2+Math.random()*.6,c:cols[i%cols.length],z:.3+Math.random()});
+  new IntersectionObserver(es=>{ vis=es[0].isIntersecting; }).observe(c);
+  addEventListener("pointermove",e=>{ mx=(e.clientX/innerWidth-.5); },{passive:true});
+  gsap.ticker.add((t,dt)=>{
+    if(!vis) return; const k=dt/16.7; ctx.clearRect(0,0,W,H);
+    for(const p of ps){
+      p.y-=p.v*k*p.z*1.4; p.ph+=.012*k; p.x+=Math.sin(p.ph)*.35*k+mx*.5*p.z;
+      if(p.y<-8){ p.y=H+8; p.x=Math.random()*W; } if(p.x<-8) p.x=W+8; if(p.x>W+8) p.x=-8;
+      const tw=.55+.45*Math.sin(p.ph*3);
+      ctx.fillStyle="rgba("+p.c+","+(p.a*tw).toFixed(3)+")"; ctx.beginPath(); ctx.arc(p.x,p.y,p.r*p.z+.4,0,6.283); ctx.fill();
+      ctx.fillStyle="rgba("+p.c+","+(p.a*tw*.18).toFixed(3)+")"; ctx.beginPath(); ctx.arc(p.x,p.y,p.r*p.z*4+1,0,6.283); ctx.fill();
+    }
+  });
+}
+
+/* ---------- feuilles flottantes : une couche qui monte avec la page ---------- */
+function startLeaves(){
+  const box=$("#leaves"); if(!box) return;
+  const cols=["#7E8760","#C69A45","#E0764A","#F2D3B3","#C9D6E3","#DCC69A"];
+  const N=innerWidth<900?2:4; const items=[]; let s=11; const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+  box.style.display="block";
+  for(let i=0;i<N;i++){
+    const size=22+rnd()*46, col=cols[i%cols.length];
+    const el=document.createElement("div"); el.className="lf"; el.style.width=size+"px"; el.style.height=size*1.5+"px"; el.style.opacity=(.18+rnd()*.24).toFixed(2);
+    el.innerHTML='<svg viewBox="0 0 24 36"><path d="M12 0C21 9 21 26 12 36 3 26 3 9 12 0Z" fill="'+col+'"/><path d="M12 5V34" stroke="rgba(16,14,11,.35)" stroke-width="1" fill="none"/></svg>';
+    box.appendChild(el);
+    gsap.to(el.firstChild,{rotation:(rnd()>.5?1:-1)*(10+rnd()*22),y:8+rnd()*14,duration:2.5+rnd()*3,yoyo:true,repeat:-1,ease:"sine.inOut",delay:rnd()*2});
+    items.push({x:rnd()*innerWidth,base:rnd()*innerHeight*1.2,d:.12+rnd()*.28,sy:gsap.quickSetter(el,"y","px"),sx:gsap.quickSetter(el,"x","px")});
+  }
+  gsap.set(box,{autoAlpha:0});
+  const zones=[".man__in","#soin","#commande"]; let on=0;
+  zones.forEach(z=>{ ScrollTrigger.create({trigger:z,start:"top 85%",end:"bottom 15%",onToggle:t=>{ on+=t.isActive?1:-1; gsap.to(box,{autoAlpha:on>0?1:0,duration:.8,overwrite:true}); }}); });
+  gsap.ticker.add(()=>{ if(on<=0) return; const H=innerHeight+160, sc=window.scrollY||0;
+    items.forEach(it=>{ it.sy((((it.base-sc*it.d)%H)+H)%H-80); it.sx(it.x+Math.sin(sc*.002+it.d*9)*24); }); });
+}
+
+/* ---------- animations au scroll ---------- */
+function buildScroll(){
+  if(built) return; built=true;
+  const mm=gsap.matchMedia();
+  const body=document.body;
+  startDust(); startLeaves();
+
+  /* I · HERO : le produit s'approche, le salon respire, le texte s'efface à la fin */
+  mm.add("(min-width:0px)",()=>{
+    const tl=gsap.timeline({defaults:{ease:"none"},scrollTrigger:{trigger:"#univers",start:"top top",end:"bottom bottom",scrub:.7}});
+    tl.to("#heroFig",{scale:1.2,yPercent:-3,duration:4,ease:"power1.inOut"},0)
+      .to("#heroBg",{scale:1.22,yPercent:-4,duration:4},0)
+      .to(beam,{rotation:-7,duration:3},0)
+      .to("#cue",{autoAlpha:0,duration:.4},0)
+      .to("#heroCopy",{yPercent:-25,autoAlpha:0,duration:.9},3.3)
+      .to({},{duration:.1});
+  });
+  mm.add("(min-width:900px) and (hover:hover)",()=>{
+    const img=$("#heroImg"), shine=$("#shine");
+    gsap.set(img,{transformPerspective:900});
+    const qx=gsap.quickTo(img,"x",{duration:1.2,ease:"power3"}), qr=gsap.quickTo(img,"rotationY",{duration:1.2,ease:"power3"}), qb=gsap.quickTo(beam,"x",{duration:1.4,ease:"power3"});
+    const mv=e=>{ const nx=e.clientX/innerWidth-.5; qx(nx*-26); qr(nx*5); qb(nx*40);
+      const r=heroFig.getBoundingClientRect(); shine.style.setProperty("--mx",((e.clientX-r.left)/r.width*100).toFixed(1)+"%"); shine.style.setProperty("--my",((e.clientY-r.top)/r.height*100).toFixed(1)+"%"); shine.style.opacity=.85; };
+    addEventListener("pointermove",mv);
+    return ()=>{ removeEventListener("pointermove",mv); shine.style.opacity=0; };
+  });
+
+  /* II · LA GRAINE : trois lignes, un disque qui change de couleur, un fond qui change de teinte */
+  mm.add("(min-width:0px)",()=>{
+    const l1=splitChars($("#sl1")), l2=splitChars($("#sl2")), l3=splitChars($("#sl3"));
+    gsap.set([l1,l2,l3],{yPercent:115});
+    const tl=gsap.timeline({defaults:{ease:"none"},scrollTrigger:{trigger:"#story",start:"top top",end:"bottom bottom",scrub:.7}});
+    tl.fromTo("#disc",{scale:.06,backgroundColor:"#a8421f"},{scale:.38,duration:3})
+      .to(l1,{yPercent:0,stagger:.05,duration:.8,ease:"power3.out"},0)
+      .to(l1,{yPercent:-115,stagger:.03,duration:.6,ease:"power3.in"},2.4)
+      .to("#manifeste",{backgroundColor:"#F2D3B3",duration:1.4},2.6)
+      .to("#disc",{scale:.7,backgroundColor:"#c69a45",duration:3},3.1)
+      .to(l2,{yPercent:0,stagger:.05,duration:.8,ease:"power3.out"},3.6)
+      .to(l2,{yPercent:-115,stagger:.03,duration:.6,ease:"power3.in"},5.7)
+      .to("#manifeste",{backgroundColor:"#D5DDBE",duration:1.4},5.9)
+      .to("#disc",{scale:1.25,backgroundColor:"#7e8760",duration:3},6.2)
+      .to(l3,{yPercent:0,stagger:.05,duration:.8,ease:"power3.out"},7.1)
+      .to("#manifeste",{backgroundColor:"#F8F3E9",duration:1.2},9.4)
+      .to("#disc",{autoAlpha:0,duration:.8},9.4)
+      .to({},{duration:.8});
+  });
+  const words=splitWords($("#manT"));
+  gsap.set(words,{opacity:.14});
+  gsap.to(words,{opacity:1,stagger:.12,ease:"none",scrollTrigger:{trigger:"#manT",start:"top 82%",end:"bottom 45%",scrub:true}});
+  gsap.fromTo("#tearSvg",{xPercent:-2.5},{xPercent:2.5,ease:"none",scrollTrigger:{trigger:"#manifeste",start:"top bottom",end:"top 10%",scrub:true}});
+  const cnt=$("#cnt"), c={v:0};
+  gsap.to(c,{v:+cnt.dataset.to,duration:1.6,ease:"power2.out",onUpdate:()=>{cnt.textContent=Math.round(c.v)},scrollTrigger:{trigger:cnt,start:"top 85%",once:true}});
+  gsap.from(".count b",{scale:.4,rotation:-12,duration:1.2,ease:"back.out(2)",scrollTrigger:{trigger:".count",start:"top 85%"}});
+
+  /* bandeaux : vitesse liée à la vitesse de défilement, sens opposés */
+  (function(){
+    const bands=[{t:$("#band1"),dir:1,x:0},{t:$("#band2"),dir:-1,x:0}];
+    gsap.ticker.add((time,dt)=>{
+      bands.forEach(b=>{ const W=b.t.scrollWidth/4; if(!W) return;
+        const speed=60+Math.abs(scrollVel)*55; b.x-=speed*scrollDir*b.dir*(dt/1000); b.x=((b.x%W)-W)%W;
+        b.t.style.transform="translate3d("+b.x.toFixed(1)+"px,0,0)"; });
+      scrollVel*=.9;
+    });
+  })();
+
+  /* transitions entre sections : la zone encore non révélée laisse voir la couleur de la section précédente */
+  function wipe(sel,from,to,prevColor){
+    const el=$(sel); if(!el) return;
+    gsap.fromTo(el,{clipPath:from},{clipPath:to,ease:"none",scrollTrigger:{trigger:el,start:"top bottom",end:"top 25%",scrub:true,
+      onToggle:s=>{ if(s.isActive) body.style.backgroundColor=prevColor; },
+      onLeave:()=>{ el.style.clipPath="none"; }}});
+    ScrollTrigger.create({trigger:el,start:"top bottom",end:"top bottom",onLeaveBack:()=>{ body.style.backgroundColor=""; }});
+  }
+  mm.add("(min-width:900px)",()=>{
+    wipe("#gamme","circle(0% at 50% 0%)","circle(150% at 50% 0%)","#C03A1A");
+    wipe("#galerie","inset(0% 100% 0% 0%)","inset(0% 0% 0% 0%)","#E6CE95");
+    wipe("#geste","inset(0% 0% 0% 100%)","inset(0% 0% 0% 0%)","#141A33");
+  });
+
+  /* III · GAMME : volets, couleur de fond par produit, titres lettre par lettre (bureau et mobile) */
+  mm.add("(min-width:0px)",()=>{
+    const items=$$("#gamStick .item"); const idx=$("#gamN");
+    const bg=["#C9D6E3","#D5DDBE","#F2D3B3","#E6CE95"];
+    gsap.set("#gamme",{backgroundColor:bg[0]});
+    const heads=items.map(it=>splitChars($("h3",it)));
+    items.forEach((it,i)=>{ it.style.zIndex=i+1; if(i>0){ gsap.set($(".item__fig",it),{clipPath:"inset(100% 0% 0% 0%)"}); gsap.set($(".item__txt",it),{autoAlpha:0}); gsap.set(heads[i],{yPercent:115}); gsap.set($(".item__num",it),{autoAlpha:0,yPercent:30}); gsap.set($(".item__blob",it),{scale:.3}); } });
+    gsap.fromTo(heads[0],{yPercent:115},{yPercent:0,stagger:.03,duration:1,ease:"power4.out",scrollTrigger:{trigger:"#gamme",start:"top 25%"}});
+    const tl=gsap.timeline({defaults:{ease:"none"},scrollTrigger:{trigger:"#gamme",start:"top top",end:"bottom bottom",scrub:.6,
+      onUpdate:s=>{ const t=s.progress*tl.duration(); let n=1; for(let k=1;k<items.length;k++){ if(t>=k-.6+.45) n=k+1; } idx.textContent="0"+n; }}});
+    items.forEach((it,i)=>{
+      if(i===0) return; const prev=items[i-1]; const L="s"+i;
+      tl.addLabel(L,i-.6);
+      tl.to($(".item__txt",prev),{autoAlpha:0,y:-50,duration:.35},L);
+      tl.to($(".item__num",prev),{autoAlpha:0,yPercent:-30,duration:.35},L);
+      tl.to($(".item__fig",prev),{clipPath:"inset(0% 0% 100% 0%)",duration:.7},L);
+      tl.to($(".item__fig",it),{clipPath:"inset(0% 0% 0% 0%)",duration:.7},L);
+      tl.to($(".item__blob",it),{scale:1,duration:.9},L);
+      tl.to("#gamme",{backgroundColor:bg[i],duration:.7},L);
+      tl.to($(".item__txt",it),{autoAlpha:1,y:0,duration:.2},L+"+=.4");
+      tl.to(heads[i],{yPercent:0,stagger:.025,duration:.45,ease:"power3.out"},L+"+=.4");
+      tl.to($(".item__num",it),{autoAlpha:1,yPercent:0,duration:.4},L+"+=.45");
+    });
+    tl.to({},{duration:.6});
+    items.forEach(it=>{ gsap.fromTo($("img",it),{scale:1.1},{scale:1,ease:"none",scrollTrigger:{trigger:"#gamme",start:"top top",end:"bottom bottom",scrub:true}}); });
+    // les formes colorées et les numéros suivent la souris
+    if(fine){
+      const q=items.map(it=>({bx:gsap.quickTo($(".item__blob",it),"x",{duration:1.2,ease:"power3"}),by:gsap.quickTo($(".item__blob",it),"y",{duration:1.2,ease:"power3"}),nx:gsap.quickTo($(".item__num",it),"x",{duration:1.6,ease:"power3"})}));
+      const mv=e=>{ const nx=e.clientX/innerWidth-.5, ny=e.clientY/innerHeight-.5; q.forEach(o=>{ o.bx(nx*-70); o.by(ny*-50); o.nx(nx*40); }); };
+      addEventListener("pointermove",mv); return ()=>removeEventListener("pointermove",mv);
+    }
+  });
+  /* IV · GALERIE : horizontale épinglée, cartes qui penchent avec la vitesse */
+  mm.add("(min-width:0px)",()=>{
+    const wrap=$("#galWrap"), track=$("#galTrack"), bar=$("#galBar"), gal=$("#galerie");
+    const dist=()=>Math.max(0,track.scrollWidth-innerWidth+80);
+    const setH=()=>{ wrap.style.height=(dist()+innerHeight)+"px"; };
+    setH(); ScrollTrigger.addEventListener("refreshInit",setH);
+    gsap.to(track,{x:()=>-dist(),ease:"none",scrollTrigger:{trigger:wrap,start:"top top",end:"bottom bottom",scrub:.5,invalidateOnRefresh:true,onUpdate:s=>{ bar.style.transform="scaleX("+s.progress.toFixed(3)+")"; }}});
+    $$(".card img",track).forEach(im=>{ gsap.fromTo(im,{"--px":-6},{"--px":6,ease:"none",scrollTrigger:{trigger:wrap,start:"top top",end:"bottom bottom",scrub:true}}); });
+    gal.classList.add("gal--on");
+    const cards=$$(".card",track);
+    gsap.from(cards,{autoAlpha:0,scale:.82,rotation:(i)=>(i%2?6:-6),stagger:.12,duration:1,ease:"power3.out",scrollTrigger:{trigger:wrap,start:"top 60%"}});
+    const skew=gsap.quickSetter(track,"skewX","deg"); let sk=0;
+    const tick=()=>{ const target=Math.max(-7,Math.min(7,-scrollVel*.18)); sk+=(target-sk)*.12; skew(sk); };
+    gsap.ticker.add(tick);
+    return ()=>{ gsap.ticker.remove(tick); ScrollTrigger.removeEventListener("refreshInit",setH); wrap.style.height=""; gal.classList.remove("gal--on"); };
+  });
+  gsap.from("#galT",{yPercent:30,autoAlpha:0,duration:1,scrollTrigger:{trigger:"#galerie",start:"top 70%"}});
+  /* V · LE GESTE : la caméra suit la mèche, et le récit change de couleur */
+  (function(){
+    const img=$("#gesImg");
+    gsap.set(img,{scale:2.2,yPercent:-11,transformOrigin:"50% 50%"});
+    gsap.set(["#gc2","#gc3"],{autoAlpha:0,y:30}); gsap.set("#gc1",{autoAlpha:1,y:0});
+    const tl=gsap.timeline({defaults:{ease:"none"},scrollTrigger:{trigger:"#geste",start:"top top",end:"bottom bottom",scrub:.8}});
+    tl.to(img,{yPercent:59,duration:3.4},0)
+      .to("#gc1",{autoAlpha:0,y:-30,duration:.4},1)
+      .fromTo("#gc2",{autoAlpha:0,y:30},{autoAlpha:1,y:0,duration:.4},1.6)
+      .to("#geste",{backgroundColor:"#7a2f15",duration:1.4},1)
+      .to("#gc2",{autoAlpha:0,y:-30,duration:.4},2.6)
+      .fromTo("#gc3",{autoAlpha:0,y:30},{autoAlpha:1,y:0,duration:.4},3.2)
+      .to("#geste",{backgroundColor:"#c0572f",duration:1.2},2.6)
+      .to(img,{scale:1,yPercent:0,duration:1.2,ease:"power2.inOut"},3.4)
+      .to({},{duration:.4});
+    gsap.from("#gesT",{autoAlpha:0,y:40,duration:1,scrollTrigger:{trigger:"#geste",start:"top 60%"}});
+  })();
+
+  /* VI · SOIN : rideau, parallaxe, goutte d'huile */
+  gsap.fromTo("#soin",{clipPath:"inset(0% 50% 0% 50%)"},{clipPath:"inset(0% 0% 0% 0%)",ease:"none",scrollTrigger:{trigger:"#soin",start:"top 95%",end:"top 25%",scrub:true,
+    onToggle:s=>{ if(s.isActive) body.style.backgroundColor="#c0572f"; },onLeave:()=>{ $("#soin").style.clipPath="none"; }}});
+  const st=splitChars($("#soinT"));
+  gsap.set(st,{yPercent:115});
+  gsap.to(st,{yPercent:0,duration:1,stagger:.05,ease:"power4.out",scrollTrigger:{trigger:"#soinT",start:"top 72%"}});
+  mm.add("(min-width:900px)",()=>{
+    $$("#soin [data-speed]").forEach(f=>{ const sp=parseFloat(f.dataset.speed); gsap.fromTo(f,{yPercent:(1-sp)*60},{yPercent:(sp-1)*60,ease:"none",scrollTrigger:{trigger:"#soin .soin__col",start:"top bottom",end:"bottom top",scrub:true}}); });
+  });
+  (function(){
+    const drop=$("#drop"), frame=drop.parentElement;
+    const tl=gsap.timeline({repeat:-1,repeatDelay:1.1,paused:true});
+    tl.fromTo(drop,{autoAlpha:0,y:0,scaleY:.4,scaleX:.7},{autoAlpha:1,scaleY:1,scaleX:1,duration:.6,ease:"power1.out"})
+      .to(drop,{y:()=>frame.offsetHeight*.075,scaleY:1.5,duration:.55,ease:"power2.in"})
+      .to(drop,{autoAlpha:0,scaleY:.5,duration:.12});
+    ScrollTrigger.create({trigger:frame,start:"top 80%",end:"bottom 20%",onToggle:s=>s.isActive?tl.play():tl.pause()});
+  })();
+  $$("#soin .frame").forEach(f=>{ gsap.from(f,{clipPath:"inset(100% 0% 0% 0%)",duration:1.2,ease:"power3.out",scrollTrigger:{trigger:f,start:"top 72%"}}); });
+  gsap.from(".gestes li",{autoAlpha:0,x:-40,stagger:.18,duration:.9,ease:"power3.out",scrollTrigger:{trigger:".gestes",start:"top 72%"}});
+
+  /* VII · COMMANDE + footer verre */
+  gsap.from("#cmdT",{autoAlpha:0,yPercent:30,duration:1,scrollTrigger:{trigger:"#cmdT",start:"top 72%"}});
+  gsap.from("#priceList li",{autoAlpha:0,x:-60,stagger:.12,duration:.9,ease:"power3.out",scrollTrigger:{trigger:"#priceList",start:"top 72%"}});
+  gsap.from("#ftGlass",{autoAlpha:0,y:80,scale:.96,duration:1.2,ease:"power3.out",scrollTrigger:{trigger:"#ftGlass",start:"top 94%"}});
+  gsap.from(".ft__cols>div",{autoAlpha:0,y:30,stagger:.12,duration:.9,ease:"power3.out",scrollTrigger:{trigger:"#ftGlass",start:"top 88%"}});
+
+  interactions();
+  initLightbox(true); initToTop(true); initNavActive();
+}
+
+/* ---------- interactions : curseur à étiquette, boutons magnétiques, inclinaison 3D ---------- */
+function interactions(){
+  if(!fine) return;
+  const cur=$("#cur"), curT=$("#curT"); cur.classList.add("on");
+  const cx=gsap.quickTo(cur,"x",{duration:.35,ease:"power3"}), cy=gsap.quickTo(cur,"y",{duration:.35,ease:"power3"});
+  addEventListener("pointermove",e=>{ cx(e.clientX); cy(e.clientY); });
+  $$("a,button,.card").forEach(el=>{
+    const label=el.dataset.cursor||"";
+    el.addEventListener("pointerenter",()=>{ curT.textContent=label; gsap.to(cur,{scale:label?2.2:1.7,duration:.4,ease:"power3"}); gsap.to(curT,{opacity:label?1:0,duration:.3}); });
+    el.addEventListener("pointerleave",()=>{ gsap.to(cur,{scale:1,duration:.4,ease:"power3"}); gsap.to(curT,{opacity:0,duration:.2}); });
+  });
+  $$(".mag").forEach(b=>{
+    const mx=gsap.quickTo(b,"x",{duration:.6,ease:"power3"}), my=gsap.quickTo(b,"y",{duration:.6,ease:"power3"});
+    b.addEventListener("pointermove",e=>{ const r=b.getBoundingClientRect(); mx((e.clientX-(r.left+r.width/2))*.3); my((e.clientY-(r.top+r.height/2))*.4); });
+    b.addEventListener("pointerleave",()=>{ mx(0); my(0); });
+  });
+  $$(".tilt").forEach(c=>{
+    const inner=$(".card__in",c);
+    const rx=gsap.quickTo(inner,"rotationX",{duration:.6,ease:"power3"}), ry=gsap.quickTo(inner,"rotationY",{duration:.6,ease:"power3"});
+    c.addEventListener("pointermove",e=>{ const r=c.getBoundingClientRect(); const nx=(e.clientX-r.left)/r.width-.5, ny=(e.clientY-r.top)/r.height-.5; ry(nx*14); rx(-ny*14); });
+    c.addEventListener("pointerleave",()=>{ rx(0); ry(0); });
+  });
+}
+
+/* ---------- lightbox : agrandissement au clic ---------- */
+function initLightbox(anim){
+  const lb=$("#lb"), x=$("#lbX"), cap=$("#lbCap"); let clone=null, from=null, opener=null;
+  function fit(img){ const r=(img.naturalWidth||1)/(img.naturalHeight||1); let w=Math.min(innerWidth*.92,innerHeight*.82*r), h=w/r; return {w,h,l:(innerWidth-w)/2,t:(innerHeight-h)/2-12}; }
+  function open(card){
+    opener=card; const img=$("img",card); const r=img.getBoundingClientRect(); from=r;
+    clone=document.createElement("img"); clone.src=img.currentSrc||img.src; clone.alt=img.alt;
+    Object.assign(clone.style,{left:r.left+"px",top:r.top+"px",width:r.width+"px",height:r.height+"px"});
+    lb.appendChild(clone); lb.classList.add("open"); lb.setAttribute("aria-hidden","false"); cap.textContent=card.dataset.cap||"";
+    if(lenis) lenis.stop(); const t=fit(img);
+    if(anim&&window.gsap){ gsap.fromTo(lb,{backgroundColor:"rgba(10,8,6,0)"},{backgroundColor:"rgba(10,8,6,.92)",duration:.5}); gsap.to(clone,{left:t.l,top:t.t,width:t.w,height:t.h,duration:.8,ease:"power4.inOut"}); gsap.fromTo([x,cap],{autoAlpha:0},{autoAlpha:1,duration:.4,delay:.5}); }
+    else Object.assign(clone.style,{left:t.l+"px",top:t.t+"px",width:t.w+"px",height:t.h+"px"});
+    x.focus();
+  }
+  function close(){
+    if(!clone) return; const done=()=>{ lb.classList.remove("open"); lb.setAttribute("aria-hidden","true"); clone.remove(); clone=null; if(lenis) lenis.start(); opener&&opener.focus(); };
+    if(anim&&window.gsap&&from){ gsap.to([x,cap],{autoAlpha:0,duration:.2}); gsap.to(lb,{backgroundColor:"rgba(10,8,6,0)",duration:.6}); gsap.to(clone,{left:from.left,top:from.top,width:from.width,height:from.height,duration:.7,ease:"power4.inOut",onComplete:done}); }
+    else done();
+  }
+  $$(".card").forEach(c=>c.addEventListener("click",()=>open(c)));
+  x.addEventListener("click",close);
+  lb.addEventListener("click",e=>{ if(e.target===lb) close(); });
+  addEventListener("keydown",e=>{ if(!lb.classList.contains("open")) return; if(e.key==="Escape") close(); if(e.key==="Tab"){ e.preventDefault(); x.focus(); } });
+}
+function initToTop(anim){ const t=$("#toTop"); if(!t) return; t.addEventListener("click",e=>{ if(anim&&lenis){ e.preventDefault(); lenis.scrollTo(0,{duration:2}); } }); }
+function initNavActive(){
+  const links=$$(".nav a"); const map=new Map(links.map(a=>[a.getAttribute("href").slice(1),a]));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ const a=map.get(e.target.id); if(!a) return; if(e.isIntersecting){ links.forEach(l=>l.removeAttribute("aria-current")); a.setAttribute("aria-current","true"); } }),{rootMargin:"-45% 0px -50% 0px"});
+  map.forEach((a,id)=>{ const s=document.getElementById(id); s&&io.observe(s); });
+}
+})();
+</script>
+</body>
+</html>
